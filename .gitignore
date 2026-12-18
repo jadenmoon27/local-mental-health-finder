@@ -1,3 +1,13 @@
+# Local credentials and developer overrides
 .env
-/backend/.env
-/frontend/.env
+.env.local
+.env.*.local
+
+# npm installs and generated build files
+node_modules/
+dist/
+*.log
+
+# Firebase Hosting cache and macOS metadata
+.firebase/
+.DS_Store
