@@ -26,7 +26,7 @@ function Navbar() {
   // Redirect user to backend Google OAuth endpoint
   const handleLogin = () => {
     window.location.href =
-      "https://local-mental-health-finder-1.onrender.com/calendar/auth";
+      `${import.meta.env.VITE_API_BASE_URL}/calendar/auth`;
   };
 
   // Clear tokens and user info on logout

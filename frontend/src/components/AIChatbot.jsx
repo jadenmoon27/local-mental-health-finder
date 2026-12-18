@@ -27,7 +27,7 @@ function AIChatbot() {
     try {
       // Call backend API with full conversation history
       const response = await axios.post(
-        "https://local-mental-health-finder-1.onrender.com/api/chatbot",
+        `${import.meta.env.VITE_API_BASE_URL}/api/chatbot`,
         { messages: updatedMessages }
       );
 
